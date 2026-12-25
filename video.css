@@ -1,0 +1,46 @@
+/* The page behind a shared link (site/videoPages.mjs). Light only: the look
+   the owner approved on 25 Dec 2026. */
+:root { color-scheme: light; --ink: #1B3A2F; --text: #2A2724; --muted: #5B7566; --cream: #F7F3E9; --gold: #86653A; }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+html[lang="en"] [lang="ar"][dir], html[lang="ar"] [lang="en"][dir],
+html[lang="en"] [data-for="ar"], html[lang="ar"] [data-for="en"] { display: none; }
+html .mark [lang] { display: inline !important; }
+
+body { margin: 0; background: var(--cream); color: var(--text); font: 16px/1.6 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+html[lang="ar"] body { line-height: 1.85; }
+body, #gone { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.top, main, .ft { width: 100%; max-width: 560px; margin-inline: auto; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.top { display: flex; justify-content: space-between; align-items: center; padding: 9px 16px; }
+.mark { display: flex; align-items: center; gap: 7px; font: 700 25px/1.4 'Aref Ruqaa', serif; color: var(--ink); text-decoration: none; }
+.sw { font: inherit; font-size: 14px; line-height: 1.6; color: var(--muted); background: #fff; border: 0; border-radius: 99px; padding: 10px 16px; cursor: pointer; }
+
+.pl { position: relative; background: #0B0E0C; display: flex; justify-content: center; }
+.pl > img, .pl > iframe, .pl > video { display: block; border: 0; }
+.wide > * { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.clip { height: min(56vh, 560px); }
+.clip > img, .clip > video, .clip > iframe { height: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+.pl > .go { position: absolute; inset: 0; margin: auto; width: 62px; height: 62px; aspect-ratio: auto; border: 0; border-radius: 50%; background: rgba(16, 22, 18, .72); display: grid; place-items: center; cursor: pointer; }
+.pl > .go::after { content: ''; position: absolute; inset: -600px; }
+.pl { overflow: hidden; }
+
+.tx { padding: 13px 18px 0; }
+.tx h1 { margin: 0; font-size: 20px; line-height: 1.45; font-weight: 600; overflow-wrap: anywhere; }
+html[lang="ar"] .tx h1 { text-align: right; }
+html[lang="en"] .tx h1 { text-align: left; }
+.tx p { margin: 3px 0 0; color: var(--muted); font-size: 15px; }
+
+.app { margin: 15px 16px 0; padding: 14px 16px 15px; border-radius: 16px; background: #fff; text-align: center; }
+.app b { display: block; font-weight: 600; color: var(--ink); }
+.btn { display: none; margin-top: 11px; border-radius: 99px; background: var(--ink); color: var(--cream); font-weight: 500; padding: 10px 14px; font-size: 15.5px; text-decoration: none; }
+.android .btn { display: block; }
+
+.ft { margin-top: auto; padding: 24px 0 13px; text-align: center; font-size: 13px; color: var(--muted); }
+.ft a { color: inherit; text-decoration: none; display: inline-block; padding: 10px 6px; }
+
+.gone { margin: auto; text-align: center; padding: 0 28px; }
+.gone h1 { font-size: 21px; margin: 10px 0 2px; color: var(--ink); font-weight: 600; }
+.gone p { margin: 0; color: var(--muted); }

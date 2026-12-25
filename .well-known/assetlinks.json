@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.minkasalam.app",
+      "sha256_cert_fingerprints": [
+        "C7:78:BB:97:7C:2B:A4:01:CE:44:46:A9:86:D4:2C:20:97:77:9D:FF:48:F3:8E:E9:9F:5B:D9:D5:03:80:7C:07",
+        "12:28:AF:20:52:D1:6C:2D:67:C7:18:6A:6F:80:C4:2F:98:51:1E:C3:F0:54:8F:A4:88:99:9D:24:9C:A0:E1:D0",
+        "72:68:32:D5:7F:1F:BA:18:50:5B:29:26:0C:D4:96:F3:D2:06:32:C1:2E:5A:BF:32:8B:EB:71:2D:48:8A:B2:CD",
+        "18:C6:A3:02:0D:00:F6:98:1B:6B:46:22:4B:E9:A4:85:0F:47:6F:75:34:B1:58:E7:47:45:33:1C:8A:9C:8F:B1"
+      ]
+    }
+  }
+]
